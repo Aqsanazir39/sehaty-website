@@ -1,27 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
     <title>Sehaty Website</title>
-    <link rel="stylesheet" href="CSS/style.css">
-</head>
-<body>
-    <header>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- header -->
+      <header>
         <nav>
+          <div class="logo">
             <a href="#">Sehaty</a>
-            <ul class = "nav-links">
-               <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-               <li><a href="#">Contact</a></li>
-              
+          </div>
+          <div class="nav-right">
+            <ul class="nav-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button type="button">Theme btn</button>
-                 <button type="button">Lang btn</button>
-                  <button type="button">Book now</button>
+              <button type="button" class="moonBtn">
+                <i class="fa-solid fa-moon"></i>
+              </button>
+              <button type="button" class="langBtn">
+                <i class="fa-solid fa-globe"></i>
+              </button>
+              <button type="button" class="bookNow">Book now</button>
             </div>
+          </div>
         </nav>
-    </header>
-</body>
+      </header>
+
+      <main>
+        <!-- Hero section -->
+        <section class="hero-section">
+          <div class="hero-heading">
+            <h1>
+              <span>Take care</span> of your body and it <br />
+              will <span>take care of you.</span>
+            </h1>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisci ng elit. Ut et
+              massa mi Aliquam in hendr urna, consectetur si uta adipiscing
+              elit. Ut et massa mi.
+            </p>
+          </div>
+          <div class="hero-img">
+            <img
+              src="https://medical-portfolio.netlify.app/static/media/female-doctor-pointing-left.001b68126ee8e17ec784.png"
+              alt="dr image"
+              height="300"
+            />
+            <div class="doctor-info-card">
+              <div class="dr-info-card-img">
+                <img
+                  src="https://medical-portfolio.netlify.app/static/media/dr-avatar.f88aad9ead9724e43657.png"
+                  alt="dr sarah smith"
+                  height="30px"
+                />
+              </div>
+              <div class="dr-info-card-text">
+                <p class="drName">Dr Sarah Smith</p>
+              </div>
+            </div>
+            <div class="med-items">
+              <button class="stethBtn">
+                <i class="fa-solid fa-stethoscope"></i>
+              </button>
+              <button class="plusBtn"><i class="fa-solid fa-plus"></i></button>
+              <button class="pulseBtn">
+                <i class="fa-solid fa-heart-pulse"></i>
+              </button>
+            </div>
+            <div class="appointmentBtn">
+              <a href=""> Make Appointment</a>
+            </div>
+          </div>
+        </section>
+        <section class="features-section">
+          <div class="feature-container">
+            <div class="feature-card" >
+              <div class="icon-box">
+                   <i class="fa-solid fa-user-doctor"></i>
+              </div>
+           
+              <h3 class="card-1-h3">Check doctor profile</h3>
+              <p>we can help you find available vaccine appoinments near you or notify you when availability.</p>
+            </div>
+            <div class="feature-card" >
+              <div class="icon-box">
+                <i class="fa-solid fa-calendar-days"></i>
+              </div>
+              <h3 class="card-2-h3">Schedule appointment</h3>
+              <p>From seasonal allergies to burn identification and treatments, we have the resources.</p>
+            </div>
+            <div class="feature-card" >
+              <div class="icon-box">
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <h3 class="card-3-h3">Get yor solution</h3>
+              <p>we can help you find available vaccine appoinments near you or notify you when availability.</p>
+            </div>
+          </div>
+        </section>
+        <!-- Other sections -->
+      </main>
+      <!-- footer -->
+      <footer></footer>
+    </div>
+  </body>
 </html>
