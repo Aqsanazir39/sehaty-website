@@ -3,7 +3,7 @@
   margin: 0 auto;
   padding: 0 20px;
   box-sizing: border-box;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 nav {
@@ -119,7 +119,7 @@ nav {
 }
 .appointmentBtn {
   position: absolute;
-  bottom: 9px;
+  bottom: 30px;
   left: 70px;
 }
 .doctor-info-card {
@@ -190,7 +190,9 @@ span {
   }
 }
 .appointmentBtn,
-.doctor-info-card {
+.doctor-info-card ,.stethBtn,
+.pulseBtn,
+.plusBtn{
   animation: floating 5s ease-in-out infinite;
 }
 
@@ -208,18 +210,40 @@ span {
 .feature-card{
     background-color: white;
     color: rgb(8, 8, 8);
-  width: 220px;
+  width: 200px;
   border-radius: 5px;
   text-align: center;
   padding: 20px;
 }
 .feature-card p{
     font-size: 14px;
-    font-weight: 300;
+    font-weight: normal;
 }
-.icon-box{
-    font-size: 18px;
+.icon-1,
+.icon-2,
+.icon-3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
+  width: 40px;
+  height: 40px;
+
+  color: white;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.icon-1 {
+  background-color: #006dff;
+}
+
+.icon-2 {
+  background-color: rgb(255, 118, 90);
+}
+
+.icon-3 {
+  background-color: rgb(245, 197, 45);
 }
 .card-1-h3{
     color: #006dff;
@@ -239,3 +263,295 @@ span {
     letter-spacing: 0.8px;
     font-weight: 400;
 }
+.about-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 70px;
+}
+.about-img{
+    flex: 1;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.about-content{
+    flex: 1;
+
+}
+.doc-experience{
+      display: flex;
+  gap: 12px;
+align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  width: 140px;
+  height: 30px;
+  background-color: rgb(250, 247, 246);
+  box-shadow: 0 2px 4px rgba(95, 97, 99, 0.2);
+  padding: 6px 10px;
+  border-radius: 5px;
+ 
+}
+.doc-exp-icon{
+      background: white;
+      color: rgb(9, 123, 87);
+  font-size: 22px;
+  height: 22px;
+}
+.pills-icon,
+.syringe-icon,
+.gear-icon{
+     display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+
+  background: whitesmoke;
+  border: none;
+  color: #006dff;
+  font-size: 12px;
+  cursor: pointer;
+
+  box-shadow: 0 2px 4px rgba(95, 97, 99, 0.2);
+}
+.syringe-icon{
+  position: absolute;
+  top: 20px;
+  right: 130px;
+}
+.gear-icon{
+  position: absolute;
+  bottom: 60px;
+  left: 120px;
+}
+.pills-icon{
+  position: absolute;
+  top: 90px;
+  left: 150px;
+}
+.doc-experience {
+  position: absolute;
+  bottom: 90px;
+  right: 26px;
+}
+.doctor-profile-card{
+    width: 450px;
+    height: 110px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(95, 97, 99, 0.2);
+    display: flex;
+  flex-direction: column;
+  position: absolute;
+  bottom: -60px;
+  left: 50px;
+}
+.doctor-name-row{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: #006dff;
+    color: #fff;
+    height: 35px;
+     border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+.doctor-name-row p{
+    font-size: 14px;
+}
+.doctor-name-row ,.fa-user-doctor{
+    font-size: 10px;
+}
+.rating-row{
+      display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #ffc107;
+      height: 20px;
+}
+.phone-row{
+      display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+     height: 20px;
+}
+.phone-row , .fa-phone{
+    color: #006dff;
+     font-size: 12px;
+}
+.phone-row p{
+    color: black;
+}
+.email-row{
+     display: flex;
+    gap: 10px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+margin-bottom: 10px;
+   
+}
+.email-row p{
+    font-size: 14px;
+    font-weight: normal;
+}
+.fa-envelope{
+    color: #006dff;
+    font-size: 12px;
+}
+
+
+.about-content {
+    flex: 1;
+}
+
+.section-label {
+    color: #006dff;
+    margin: 0;
+}
+
+.about-heading {
+    font-size: 46px;
+    margin: 10px 0;
+}
+
+.about-p {
+    margin: 0 0 25px;
+}
+
+.make-appointment{
+      background-color:#006dff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: 500;
+  font-size: 14px;
+  border: none;
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+.doc-experience,
+.pills-icon,
+.syringe-icon,
+.gear-icon{
+  animation: floating 5s ease-in-out infinite;
+}
+.how-it-works-section{
+
+    margin-top: 180px;
+}
+.how-it-work-heading{
+    text-align: center;
+font-size: 46px;
+font-weight: 700;
+}
+.how-it-work-p{
+     text-align: center;
+     color: #1b1a1a;
+}
+.steps-container{
+    background-color: #006dff;
+    height: 80px;
+    display: flex;
+    color: #fff;
+    padding: 10px 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 5px;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.appointment-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 230px;
+    height: 70px;
+    gap: 10px;
+}
+.appointment-icon{
+    font-size: 24px;
+    height: 50px;
+    width: 160px;
+    background-color: rgb(137 196 255);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 5px;
+}
+.appointment-text h3{
+    font-size: 14px;
+    margin: 0px;
+}
+.appointment-text p{
+      font-size: 14px;
+    margin: 0px;
+    color: rgb(209 213 219);
+}
+.clinic-box{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 230px;
+    height: 70px;
+    gap: 10px;
+}
+.clinic-icon{
+      font-size: 24px;
+    height: 50px;
+    width: 110px;
+    background-color:rgb(255 118 90);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 5px;
+}
+.clinic-text, h3{
+        font-size: 14px;
+    margin: 0px;
+    color: #fff;
+}
+  .clinic-text,p   {font-size: 14px;
+    margin: 0px;
+    color: rgb(209 213 219);}
+    .treatment-box{
+             display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 230px;
+    height: 70px;
+    gap: 10px;
+    }
+     .treatment-icon{
+    font-size: 24px;
+    height: 50px;
+    width: 110px;
+    background-color:rgb(225, 180, 64);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 5px;
+    }
